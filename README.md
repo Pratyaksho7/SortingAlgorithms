@@ -34,9 +34,7 @@ Time Complexity → O(n²)
 Recurrence: T(n) = T(n/2)  
 → O(log n)
 
-## Conclusion
 
-The experimental results (time and iteration count) match the theoretical complexities derived using Master’s Theorem.
 
 ## Compilation
 
